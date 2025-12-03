@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BAE | Tech Streaming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              bae: {
+                bg: '#000000', // Netflix-style pure black
+                card: '#141414',
+                accent: '#0EFFCE',
+                blue: '#0066FF',
+                cyan: '#00D1FF',
+                text: '#FFFFFF',
+                subtext: '#AAB3C2',
+                border: '#333333',
+              }
+            },
+            backgroundImage: {
+              'bae-gradient': 'linear-gradient(135deg, #0066FF 0%, #00D1FF 100%)',
+              'hero-fade': 'linear-gradient(to top, #000000 0%, transparent 60%)',
+              'row-fade-l': 'linear-gradient(to right, #000000 0%, transparent 100%)',
+              'row-fade-r': 'linear-gradient(to left, #000000 0%, transparent 100%)',
+            },
+            animation: {
+              'scale-in': 'scaleIn 0.3s ease-in-out forwards',
+            },
+            keyframes: {
+              scaleIn: {
+                '0%': { transform: 'scale(1)' },
+                '100%': { transform: 'scale(1.05)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #000000;
+        color: #FFFFFF;
+        overflow-x: hidden;
+      }
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      .no-scrollbar {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+      }
+      
+      .aspect-video-cinematic {
+        aspect-ratio: 16 / 9;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
